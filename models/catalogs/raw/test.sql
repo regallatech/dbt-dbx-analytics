@@ -1,0 +1,1 @@
+select * from dev_products.information_schema.catalogs
